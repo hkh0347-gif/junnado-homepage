@@ -10,8 +10,10 @@
 | `index.html` | 페이지 본문, SEO 메타(description·Open Graph·Twitter Card), JSON-LD `Restaurant` 구조화 데이터 |
 | `assets/style.css` | 스타일 (라이트/다크 모드, 모바일·PC 반응형) |
 | `assets/jeonnado_1.jpg` ~ `jeonnado_6.jpg` | 매장·음식 사진 6장 (매장 공개 프로필 사진) |
+| `assets/poster-somtam.jpg` | 훈이님이 주신 『小貪大失(소탐대실)』 철학 포스터 |
+| `assets/logo-light.png`, `logo-gold.png`, `logo-dark.png` | 포스터 오른쪽 아래 전나도 정식 로고를 크롭·투명 처리한 파일 |
 | `assets/og-image.jpg` | 공유 미리보기 이미지 1200×630 |
-| `assets/favicon.svg`, `assets/apple-touch-icon.png` | 사이트 아이콘 |
+| `assets/favicon.svg`, `favicon.png`, `apple-touch-icon.png` | 사이트 아이콘 (로고 육각형 마크) |
 | `robots.txt`, `sitemap.xml` | 검색엔진용 |
 
 ## 올리기
@@ -38,6 +40,12 @@
 - **영업시간·전화**: `index.html`의 `.hero__facts`, `.info`, 푸터, JSON-LD `openingHoursSpecification`·`telephone`
 - **사진**: `assets/jeonnado_*.jpg`를 같은 파일명으로 교체
 - **지도**: `.map-card iframe`의 구글 지도 embed 주소 (매장 좌표 `37.5423895, 127.0709291`)
+
+## 브랜드 문구 (훈이님 제공)
+- `오메 반갑소잉` — 히어로 인사
+- `솔찬히 잡수시고 째깐만 남기쇼잉` — 솥뚜껑 한 판 스토리 마무리 인사
+- `小貪大失(소탐대실)` — “우리에게 작은 것은 곧 욕심이며 큰 것은 바로 당신입니다.”
+- `전나도 삼유(3有)` — 18시 이전 군산 소고기무국 무료 · 소주·맥주 1,700원 · 3층 전나주막 대관
 
 ## 참고
 - 지도 iframe은 구글 지도 embed(API 키 없이 동작)이며, 옆의 버튼(구글 지도·네이버 지도·카카오맵)은 각 지도 앱/웹으로 연결됩니다.
