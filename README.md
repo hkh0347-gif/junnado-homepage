@@ -1,0 +1,46 @@
+# 전나도 프리미엄 솥뚜껑구이 건대점 — 정적 웹사이트
+
+이 폴더(`websites/jeonnado/`)를 통째로 웹 호스팅에 올리면 그대로 서비스됩니다.
+빌드 도구 없이 `index.html`과 `assets/`만 있으면 됩니다.
+
+## 파일 구성
+
+| 파일 | 설명 |
+|---|---|
+| `index.html` | 페이지 본문, SEO 메타(description·Open Graph·Twitter Card), JSON-LD `Restaurant` 구조화 데이터 |
+| `assets/style.css` | 스타일 (라이트/다크 모드, 모바일·PC 반응형) |
+| `assets/jeonnado_1.jpg` ~ `jeonnado_6.jpg` | 매장·음식 사진 6장 (매장 공개 프로필 사진) |
+| `assets/og-image.jpg` | 공유 미리보기 이미지 1200×630 |
+| `assets/favicon.svg`, `assets/apple-touch-icon.png` | 사이트 아이콘 |
+| `robots.txt`, `sitemap.xml` | 검색엔진용 |
+
+## 올리기
+
+### GitHub Pages
+1. 새 저장소를 만들고 이 폴더의 내용물(`index.html`, `assets/`, `robots.txt`, `sitemap.xml`)을 저장소 루트에 올립니다.
+2. Settings → Pages → Build and deployment → Source: **Deploy from a branch** → `main` / `(root)` 선택 후 저장.
+3. 잠시 뒤 `https://<계정>.github.io/<저장소>/`에서 열립니다.
+4. 자체 도메인(`junnado.com` 등)을 붙이려면 Settings → Pages → Custom domain에 도메인을 입력하고, 도메인 DNS를 GitHub Pages에 맞게 설정합니다.
+
+### Vercel / Netlify
+- **Vercel**: 이 폴더에서 `vercel` CLI로 배포하거나, 대시보드에서 폴더를 끌어다 놓습니다.
+- **Netlify**: app.netlify.com → Add new site → Deploy manually → 이 폴더를 끌어다 놓습니다.
+- 두 서비스 모두 Custom domain 메뉴에서 도메인을 연결합니다.
+
+### 일반 웹 호스팅 (카페24·가비아 등)
+- FTP로 이 폴더의 내용물을 `public_html`(또는 www) 루트에 그대로 올립니다.
+
+## 도메인을 바꾸면 함께 바꿀 곳
+`index.html` 안의 `https://junnado.com/` — `canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD의 `@id`·`url`·`hasMenu`·`image` / `sitemap.xml`의 `<loc>` / `robots.txt`의 `Sitemap` 주소.
+
+## 자주 고치는 곳
+- **메뉴·가격**: `index.html` → `<section class="menu" id="menu">` 안의 `.dish` 항목
+- **영업시간·전화**: `index.html`의 `.hero__facts`, `.info`, 푸터, JSON-LD `openingHoursSpecification`·`telephone`
+- **사진**: `assets/jeonnado_*.jpg`를 같은 파일명으로 교체
+- **지도**: `.map-card iframe`의 구글 지도 embed 주소 (매장 좌표 `37.5423895, 127.0709291`)
+
+## 참고
+- 지도 iframe은 구글 지도 embed(API 키 없이 동작)이며, 옆의 버튼(구글 지도·네이버 지도·카카오맵)은 각 지도 앱/웹으로 연결됩니다.
+- 전화 버튼은 `tel:02-497-1005`로 연결됩니다.
+- 메뉴·가격은 네이버 플레이스 메뉴판(2026.10.08 업데이트) 기준이며, 페이지 하단에도 그렇게 적어 두었습니다. 가격이 바뀌면 함께 고쳐 주세요.
+- 웹폰트(Do Hyeon, Hahmlet, Pretendard)는 온라인 글꼴 서비스에서 불러오며, 불러오지 못해도 시스템 글꼴로 읽힙니다.

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#BC3A26"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="10.5" fill="none" stroke="#F7F0E2" stroke-opacity=".45" stroke-width="1.6"/>
+  <text x="32" y="45.5" text-anchor="middle" font-family="'Do Hyeon','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="37" font-weight="700" fill="#FFF6E8">전</text>
+</svg>
