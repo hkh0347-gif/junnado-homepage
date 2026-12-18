@@ -292,6 +292,32 @@ a { -webkit-tap-highlight-color: transparent; }
   to { transform: translateX(-50%); }
 }
 
+/* ---------- 홍보영상 ---------- */
+.film { padding: 60px 0 8px; }
+.film__head { margin-bottom: 24px; }
+.film__frame {
+  position: relative; margin: 0; overflow: hidden; border-radius: 4px;
+  background: var(--black); border: 1px solid rgba(224, 178, 90, .38);
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .9);
+}
+.film__frame video {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  background: #000; object-fit: cover;
+}
+.film__cap {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px;
+  padding: 12px 16px; border-top: 1px solid var(--line-dark);
+  background: var(--coal-2); color: var(--cream);
+  font-size: 13px; font-weight: 600; letter-spacing: .01em; line-height: 1.5;
+}
+.film__meta { color: var(--cream-3); font-weight: 500; font-size: 12.5px; }
+@media (min-width: 900px) {
+  .film { padding: 88px 0 12px; }
+  .film__head { max-width: 44rem; margin-bottom: 34px; }
+  .film__frame { max-width: 960px; margin-inline: auto; }
+  .film__cap { padding: 14px 20px; font-size: 13.5px; }
+}
+
 /* ---------- 01 솥뚜껑 한 판 ---------- */
 .story { padding: 72px 0 0; }
 .story__head { margin-bottom: 34px; }
