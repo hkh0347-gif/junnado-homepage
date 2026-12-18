@@ -711,10 +711,18 @@ a { -webkit-tap-highlight-color: transparent; }
   .visit__shots { grid-template-columns: repeat(4, 1fr); }
 }
 
+/* 히어로 도구 줄 — 좁은 화면에서 스크롤 표시와 겹치지 않게 */
+@media (max-width: 480px) {
+  .hero__tools { gap: 14px; }
+  .hero__tool { letter-spacing: .08em; }
+}
+
 /* 아주 좁은 화면 */
 @media (max-width: 350px) {
   .brand img { height: 36px; }
   .hero__hello { font-size: 56px; }
+  .hero__tools { gap: 10px; }
+  .hero__tool { font-size: 11px; letter-spacing: .04em; }
   .info__row { grid-template-columns: 62px minmax(0, 1fr); }
   .origin__pair figure { grid-template-columns: 68px minmax(0, 1fr); }
 }
