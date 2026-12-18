@@ -328,11 +328,11 @@ a { -webkit-tap-highlight-color: transparent; }
 .story__photos figure { position: relative; margin: 0; overflow: hidden; border-radius: 4px; background: var(--coal-2); }
 .story__photos img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .p-a { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
-.p-a img { object-position: 50% 60%; }
+.p-a img { object-position: 50% 50%; }
 .p-b, .p-c { aspect-ratio: 3 / 4; }
-.p-b img { object-position: 50% 45%; }
-.p-c img { object-position: 50% 60%; }
-.p-d { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+.p-b img { object-position: 50% 42%; }
+.p-c img { object-position: 50% 50%; }
+.p-d { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
 .p-d img { object-position: 50% 55%; }
 .photos__cap {
   position: absolute; left: 12px; bottom: 10px;
@@ -358,6 +358,27 @@ a { -webkit-tap-highlight-color: transparent; }
 }
 .step p { margin: 0; font-size: 14.5px; line-height: 1.8; color: var(--cream-2); }
 .step p strong { color: var(--gold-2); font-weight: 700; }
+
+/* 한 상을 채우는 것들 (사진 갤러리) */
+.plates { margin: 34px 0 0; }
+.plates__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 0 0 14px; }
+.plates__title {
+  margin: 0; font-family: var(--font-serif); font-weight: 700;
+  font-size: clamp(20px, 4.8vw, 26px); letter-spacing: -.02em; color: var(--cream);
+}
+.plates__sub { margin: 0; font-size: 12.5px; color: var(--cream-3); letter-spacing: .01em; }
+.plates__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.plate { position: relative; margin: 0; overflow: hidden; border-radius: 4px; background: var(--coal-2); aspect-ratio: 1 / 1; }
+.plate img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.plate:nth-child(1) img { object-position: 50% 50%; }
+.plate:nth-child(2) img { object-position: 50% 50%; }
+.plate:nth-child(3) img { object-position: 50% 50%; }
+.plate:nth-child(4) img { object-position: 50% 50%; }
+.plate:nth-child(5) img { object-position: 50% 55%; }
+.plate:nth-child(6) img { object-position: 50% 50%; }
+.plate:nth-child(7) img { object-position: 50% 50%; }
+.plate:nth-child(8) img { object-position: 50% 30%; }
+.plate .photos__cap { left: 8px; bottom: 7px; padding: 3px 7px; font-size: 10.5px; }
 
 .story__quote {
   position: relative; overflow: hidden;
@@ -442,6 +463,42 @@ a { -webkit-tap-highlight-color: transparent; }
 .phil__text p { margin: 20px 0 0; font-size: 15px; line-height: 1.85; color: var(--cream-2); }
 .phil__mark { display: block; margin-top: 28px; height: 46px; width: auto; opacity: .9; }
 
+/* ---------- 04 전라도 특산물 지도 ---------- */
+.origin {
+  padding: 68px 0 76px; border-top: 1px solid var(--line-dark);
+  background: linear-gradient(180deg, var(--coal) 0%, #1A140E 100%);
+}
+.origin__grid { display: grid; gap: 28px; margin-top: 32px; align-items: center; }
+.origin__poster {
+  position: relative; margin: 0 auto; max-width: 420px; border-radius: 4px; overflow: hidden;
+  background: #F1E8D5; border: 1px solid rgba(224, 178, 90, .35);
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .9);
+}
+.origin__poster img { display: block; width: 100%; height: auto; }
+.origin__poster figcaption {
+  padding: 10px 14px; background: var(--coal-2); color: var(--cream-3);
+  font-size: 12px; letter-spacing: .02em; border-top: 1px solid var(--line-dark);
+}
+.origin__cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.origin__card {
+  position: relative; margin: 0; overflow: hidden; border-radius: 4px;
+  background: var(--coal-2); border: 1px solid var(--line-dark);
+}
+.origin__card img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.origin__card figcaption { padding: 11px 12px 13px; }
+.origin__card strong {
+  display: block; font-family: var(--font-serif); font-weight: 700;
+  font-size: clamp(15px, 3.8vw, 18px); letter-spacing: -.02em; color: var(--gold-2);
+}
+.origin__card span { display: block; margin-top: 4px; font-size: 12.5px; line-height: 1.6; color: var(--cream-2); }
+.origin__chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0 0; padding: 0; list-style: none; }
+.origin__chips li {
+  padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line-dark-2);
+  font-size: 12.5px; color: var(--cream-2);
+}
+.origin__note { margin: 16px 0 0; font-size: 13px; line-height: 1.7; color: var(--cream-3); }
+.origin__note strong { color: var(--cream-2); font-weight: 600; }
+
 /* ---------- 메뉴 ---------- */
 .menu { padding: 64px 0 76px; }
 .menu__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; margin-bottom: 28px; }
@@ -507,9 +564,14 @@ a { -webkit-tap-highlight-color: transparent; }
 .map-card iframe { display: block; width: 100%; height: 264px; border: 0; border-radius: 4px; background: #221C16; }
 .map-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .visit__shots { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
-.visit__shots img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }
-.visit__shots img:first-child { object-position: 50% 40%; }
-.visit__shots img:last-child { object-position: 50% 30%; }
+.visit__shots figure { position: relative; margin: 0; overflow: hidden; border-radius: 4px; background: var(--coal-3); }
+.visit__shots img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.visit__shots figcaption {
+  position: absolute; left: 8px; bottom: 7px; padding: 3px 7px; border-radius: 3px;
+  background: rgba(11, 9, 7, .72); color: var(--cream);
+  font-size: 11px; font-weight: 600; letter-spacing: .02em;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
 
 @media (min-width: 900px) {
   .story { padding: 100px 0 0; }
@@ -520,12 +582,21 @@ a { -webkit-tap-highlight-color: transparent; }
   .p-d { grid-column: 2 / span 2; grid-row: 2; aspect-ratio: auto; }
   .step { grid-template-columns: 92px 1fr; gap: 24px; padding: 30px 0; }
   .step__no { font-size: 42px; }
-  .story__quote { padding: 80px 0 104px; }
+  .plates { margin-top: 44px; }
+  .plates__grid { grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .plate .photos__cap { font-size: 11px; }
+  .story__quote { padding: 64px 0 104px; }
   .three { padding: 96px 0 100px; }
   .three__grid { grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 44px; }
   .has { padding: 30px 26px 32px; min-height: 230px; align-content: start; }
   .philosophy { padding: 96px 0 104px; }
   .phil__grid { grid-template-columns: 1fr 1fr; gap: 64px; }
+  .origin { padding: 96px 0 104px; }
+  .origin__grid { grid-template-columns: .85fr 1.15fr; gap: 56px; }
+  .origin__poster { max-width: 460px; }
+  .origin__cards { gap: 14px; }
+  .origin__card figcaption { padding: 14px 16px 16px; }
+  .origin__card span { font-size: 13px; }
   .menu { padding: 92px 0 104px; }
   .visit { padding: 92px 0 96px; }
   .visit__grid { grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }

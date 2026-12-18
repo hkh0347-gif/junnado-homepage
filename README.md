@@ -9,7 +9,11 @@
 |---|---|
 | `index.html` | 페이지 본문, SEO 메타(description·Open Graph·Twitter Card), JSON-LD `Restaurant` 구조화 데이터 |
 | `assets/style.css` | 스타일 (라이트/다크 모드, 모바일·PC 반응형) |
-| `assets/jeonnado_1.jpg` ~ `jeonnado_6.jpg` | 매장·음식 사진 6장 (매장 공개 프로필 사진) |
+| `assets/hero-sokttukkeong.jpg` | 히어로 대표 사진 — 솥뚜껑 한 상 풀샷 (2026-12-18 사장님 제공) |
+| `assets/story-grilling.jpg`, `story-meat-cuts.jpg`, `story-highball.jpg`, `story-table.jpg` | 01 솥뚜껑 한 판 모자이크 사진 4장 |
+| `assets/plates-*.jpg` | 한 상을 채우는 것들 갤러리 8장 (밑반찬·뚝배기·솥뚜껑·전통주) |
+| `assets/jeolla-map.jpg`, `specialty-gosari.jpg`, `specialty-minari.jpg` | 전라도 특산물 지도 포스터와 장수 고사리·나주 미나리 카드 |
+| `assets/space-*.jpg` | 매장 내외부 사진 4장 (한옥 외관·간판·홀·로고 벽면) |
 | `assets/poster-somtam.jpg` | 훈이님이 주신 『小貪大失(소탐대실)』 철학 포스터 |
 | `assets/logo-light.png`, `logo-gold.png`, `logo-dark.png` | 포스터 오른쪽 아래 전나도 정식 로고를 크롭·투명 처리한 파일 |
 | `assets/og-image.jpg` | 공유 미리보기 이미지 1200×630 |
@@ -38,7 +42,7 @@
 ## 자주 고치는 곳
 - **메뉴·가격**: `index.html` → `<section class="menu" id="menu">` 안의 `.dish` 항목
 - **영업시간·전화**: `index.html`의 `.hero__facts`, `.info`, 푸터, JSON-LD `openingHoursSpecification`·`telephone`
-- **사진**: `assets/jeonnado_*.jpg`를 같은 파일명으로 교체
+- **사진**: `assets/` 안의 같은 파일명으로 교체 (히어로는 `hero-sokttukkeong.jpg`, 스토리는 `story-*.jpg`, 갤러리는 `plates-*.jpg`, 특산물은 `jeolla-map.jpg`·`specialty-*.jpg`, 매장은 `space-*.jpg`)
 - **지도**: `.map-card iframe`의 구글 지도 embed 주소 (매장 좌표 `37.5423895, 127.0709291`)
 
 ## 브랜드 문구 (훈이님 제공)
