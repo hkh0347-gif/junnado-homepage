@@ -10,6 +10,7 @@
 | `index.html` | 페이지 본문, SEO 메타(description·Open Graph·Twitter Card), JSON-LD `Restaurant` 구조화 데이터 |
 | `assets/style.css` | 스타일 — 풀스크린 영상 히어로·풀블리드 사진·헤어라인 중심의 묵직한 에디토리얼 레이아웃 (모바일·PC 반응형) |
 | `assets/promo.mp4`, `assets/promo-poster.jpg` | 히어로 풀스크린 배경 영상(무음 자동재생 루프)과 포스터 |
+| `assets/reel-20261218.mp4`, `assets/reel-20261218-poster.jpg` | 05 전나도와 고객 섹션의 첫 번째 릴스(9:16 세로, 18초)와 포스터 |
 | `assets/hero-sokttukkeong.jpg` | 05 메뉴 섹션의 시그니처 한 상 풀샷 (2026-12-18 사장님 제공) |
 | `assets/story-grilling.jpg`, `story-meat-cuts.jpg`, `story-highball.jpg`, `story-table.jpg` | 01 솥뚜껑 한 판 풀블리드 사진과 두 번째 인사 배경 사진 |
 | `assets/plates-*.jpg` | 한 상을 채우는 것들 시그니처 컷 (밑반찬·된장짜글이·한 상·전통주) |
@@ -45,6 +46,7 @@
 - **영업시간·전화**: `index.html`의 `.info`, `.visit__actions`, 푸터, JSON-LD `openingHoursSpecification`·`telephone`
 - **사진·영상**: `assets/` 안의 같은 파일명으로 교체 (히어로 영상은 `promo.mp4`·`promo-poster.jpg`, 스토리는 `story-*.jpg`, 갤러리는 `plates-*.jpg`, 메뉴 시그니처 컷은 `hero-sokttukkeong.jpg`, 특산물은 `jeolla-map.jpg`·`specialty-*.jpg`, 매장은 `space-*.jpg`)
 - **지도**: `.map-card iframe`의 구글 지도 embed 주소 (매장 좌표 `37.5423895, 127.0709291`)
+- **전나도와 고객(릴스 아카이브)**: `index.html`의 `<section class="guests" id="customers">` 안 `.reels` 에 `<article class="reel" id="reel-날짜">` 를 하나씩 추가하고(영상·포스터는 `assets/reel-YYYYMMDD.mp4`·`-poster.jpg`), `.reels__index` 목록과 `.guests__archive-title small` 의 편수(`01편`)를 함께 고칩니다. 영상은 9:16 세로·faststart(moov 앞)로 넣어 주세요.
 
 ## 브랜드 문구 (훈이님 제공)
 - `오메 반갑소잉` — 히어로 인사
