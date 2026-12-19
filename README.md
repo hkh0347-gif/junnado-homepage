@@ -10,7 +10,9 @@
 | `index.html` | 페이지 본문, SEO 메타(description·Open Graph·Twitter Card), JSON-LD `Restaurant` 구조화 데이터 |
 | `assets/style.css` | 스타일 — 풀스크린 영상 히어로·풀블리드 사진·헤어라인 중심의 묵직한 에디토리얼 레이아웃 (모바일·PC 반응형) |
 | `assets/promo.mp4`, `assets/promo-poster.jpg` | 히어로 풀스크린 배경 영상(무음 자동재생 루프)과 포스터 |
-| `assets/reel-20261218.mp4`, `assets/reel-20261218-poster.jpg` | 05 전나도와 고객 섹션의 첫 번째 릴스(9:16 세로, 18초)와 포스터 |
+| `assets/reel-20261218.mp4`, `assets/reel-20261218-poster.jpg` | 05 전나도와 고객 섹션 01편 — 연말 단체 회식 릴스(9:16 세로, 18초)와 포스터 |
+| `assets/reel-20261219-birthday.mp4`, `-poster.jpg` | 05 전나도와 고객 섹션 02편 — 생일파티 릴스(9:16 세로, 19초)와 포스터 |
+| `assets/reel-20261219-wedding.mp4`, `-poster.jpg` | 05 전나도와 고객 섹션 03편 — 청첩장모임 릴스(9:16 세로, 16.6초)와 포스터 |
 | `assets/hero-sokttukkeong.jpg` | 05 메뉴 섹션의 시그니처 한 상 풀샷 (2026-12-18 사장님 제공) |
 | `assets/story-grilling.jpg`, `story-meat-cuts.jpg`, `story-highball.jpg`, `story-table.jpg` | 01 솥뚜껑 한 판 풀블리드 사진과 두 번째 인사 배경 사진 |
 | `assets/plates-*.jpg` | 한 상을 채우는 것들 시그니처 컷 (밑반찬·된장짜글이·한 상·전통주) |
